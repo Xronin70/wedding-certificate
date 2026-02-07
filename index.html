@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Little Wedding 💍</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>💖 Virtual Wedding Certificate 💖</h1>
+
+  <form id="detailsForm">
+    <input type="text" id="herName" placeholder="Your Name 💕" required>
+    <input type="text" id="hisName" placeholder="His Name 😌" required>
+    <input type="email" id="email" placeholder="Your Email 📧" required>
+    <input type="date" id="date" required>
+    <button type="submit">Next ➡️</button>
+  </form>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>Almost there, <span id="showHerName"></span> 💘</h1>
+  <p>Are you sure you want to spend the rest of your life with this lame guy? 😏</p>
+
+  <button onclick="goToPage(3)">Yes I am ready 💍</button>
+  <button id="runaway1">Hell no 😤</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h1>Think of this decision again 🤔</h1>
+
+  <button onclick="goToPage(4)">Yes I am ready 💖</button>
+  <button id="runaway2">Hell no 😈</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <h1>Final Questions 😌</h1>
+
+  <div class="question">
+    <p>Are you Aayush Maya?</p>
+    <button onclick="correct(this)">Yes</button>
+    <button onclick="wrong(this)">No</button>
+  </div>
+
+  <div class="question">
+    <p>Max and Lewis are his best friends?</p>
+    <button onclick="correct(this)">Yes</button>
+    <button onclick="wrong(this)">No</button>
+  </div>
+
+  <button id="certificateBtn" onclick="goToPage(5)" disabled>
+    Click for your marriage certificate 💍
+  </button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+  <div class="certificate">
+    <h1>💍 Marriage Certificate 💍</h1>
+    <p>This certifies that</p>
+    <h2 id="certHer"></h2>
+    <p>and</p>
+    <h2 id="certHis"></h2>
+    <p>are officially married 💖</p>
+    <p>Date: <span id="certDate"></span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
